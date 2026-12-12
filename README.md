@@ -1,1 +1,1 @@
-This app is helpful to record movements of of aircrafts day to day basis. Generated data can be used to record, report timings, special notes and track charges receivable.For help contact Ckatkar75@gmail.com.
+This app helps to maintain records of shifting aircrafts on ground, day to day basis. Get monthly report in Excel, PDF, and share message of shiting directly on Whatsapp. For help contact Ckatkar75@gmail.com.
