@@ -1,5 +1,5 @@
 {
-  "name": "Ground Ops Dashboard",
+  "name": "Ground Ops",
   "short_name": "GndOps",
   "description": "Aviation ground operations logger.",
   "start_url": "./index.html",
